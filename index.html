@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Stopwatch Web Application</title>
+  </head>
+  <body>
+    <div class="container">
+      <h1 class="title">Stopwatch Web Application</h1>
+
+      <div class="stopwatch-container">
+        <div class="display" id="display">00:00:00</div>
+
+        <div class="controls">
+          <button id="startBtn" class="btn btn-start">Start</button>
+          <button id="pauseBtn" class="btn btn-pause" disabled>Pause</button>
+          <button id="resetBtn" class="btn btn-reset">Reset</button>
+          <button id="lapBtn" class="btn btn-lap" disabled>Lap</button>
+        </div>
+      </div>
+
+      <div class="laps-container">
+        <h2 class="laps-title">Lap Times</h2>
+        <ul id="lapsList" class="laps-list"></ul>
+      </div>
+
+      <div class="theme-toggle">
+        <button id="themeBtn" class="theme-btn" title="Toggle Dark/Light Mode">
+          <span class="theme-icon">🌙</span>
+        </button>
+      </div>
+    </div>
+    <script src="main.js"></script>
+  </body>
+</html>
